@@ -35,7 +35,7 @@ Chrome 下载目录的 `DOIFulltextTXT` 文件夹中会出现：
 
 ## 适用范围
 
-当前正文规则覆盖 IJSEM、Springer 期刊文章、PMC、ScienceDirect、Oxford Academic、Nature 和 Wiley。在这些网页上如果正文不可读取、但能识别摘要，就保存摘要并标为 `abstract_only`；连摘要也找不到时标为 `no_fulltext`。没有配置的出版社和整本书 DOI 暂不打开，标为 `unsupported`。页面是 PDF 阅读器或没有访问权限时，也可能没有可保存的摘要。遇到人工验证时会暂停，保留论文标签页。
+当前正文规则覆盖Springer、PMC、ScienceDirect、Oxford Academic、Nature 和 Wiley。在这些网页上如果正文不可读取、但能识别摘要，就保存摘要并标为 `abstract_only`；连摘要也找不到时标为 `no_fulltext`。没有配置的出版社和整本书 DOI 暂不打开，标为 `unsupported`。页面是 PDF 阅读器或没有访问权限时，也可能没有可保存的摘要。遇到人工验证时会暂停，保留论文标签页。
 
 更新至 1.0.7 后，若要为以前的 `no_fulltext` 记录补存摘要，请在控制页勾选「重试已失败的 DOI」再运行；已保存正文的记录会跳过。已经保存摘要的记录会跳过，勾选重试后则会再次尝试获取正文。1.0.7 补充了 Wiley 等页面中以 `Abstract` 标题展示的摘要识别。
 
