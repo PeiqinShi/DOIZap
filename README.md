@@ -37,6 +37,8 @@ Chrome 下载目录的 `DOIFulltextTXT` 文件夹中会出现：
 
 ## 适用范围
 
+1.1.1 起补充 ASM Journals 正文识别：当通用正文区域未命中时，检查页面可见的 Introduction、Methods、Results 等连续章节，满足章节和长度条件才保存为正文。另增加「仅摘要补抓正文」，用于重试此前保存为 `abstract_only` 的 DOI。若选了保存文件夹，`abstracts` 子文件夹中的 TXT 仍会被识别为“仅摘要”，可在该模式下补抓；已经保存的正文继续跳过。旧摘要不会被自动删除。
+
 1.0.9 起，勾选「只重试无正文、无摘要的 DOI」会仅处理此前尝试过但没有保存任何 TXT 的记录，包括 `no_fulltext`、旧版 `unsupported` 和访问错误；`abstract_only`、已保存正文和从未处理的 DOI 均跳过。整本书 DOI 仍不重试。
 
 1.0.8 起，期刊论文 DOI 不再因出版社未配置而直接跳过。扩展会打开 DOI 网页，优先使用 IJSEM、Springer、PMC、ScienceDirect、Oxford Academic、Nature 和 Wiley 的现有正文规则；其他网站尝试从可识别的文章区域提取正文，再回退到网页摘要。正文不可读取但有摘要时标为 `abstract_only`，连摘要也找不到时标为 `no_fulltext`。整本书 DOI 仍标为 `unsupported`。网页能打开不代表一定能提取正文：出版社排版、登录页、PDF 阅读器或页面访问限制都可能影响结果。遇到人工验证时会暂停，保留论文标签页。提取结果应抽样核对是否为完整正文。
