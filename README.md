@@ -1,7 +1,5 @@
 # DOI 全文 TXT 采集工具包
 
-**版本：1.1.5** · [下载工具包 ZIP](DOI全文TXT工具包.zip)
-
 选择含 DOI 的 `.xlsx`、`.csv`、`.tsv` 或 `.txt` 文件后，Chrome 扩展会从文件中提取并去重 DOI，逐篇打开论文网页。优先将可读取的正文保存为 TXT；未获取正文但网页有可识别摘要时，改为保存摘要 TXT，同时导出逐篇状态表。Excel 可以有多个工作表；DOI 可以是 `10.xxxx/...`，也可以出现在 `https://doi.org/...` 链接文字中。旧版 `.xls` 请先另存为 `.xlsx`。
 
 ## 安装
@@ -38,6 +36,8 @@ Chrome 下载目录的 `DOIFulltextTXT` 文件夹中会出现：
 关闭 VPN、切换网络或完成验证后，是否能看见非 OA 全文仍取决于你当前的机构订阅权限。
 
 ## 适用范围
+
+1.1.6 增加 ASM Journals 和 PMC 上的短篇 Genome Announcements 正文识别。带有「Genome Announcement」或「Announcement」标题的短篇正文可以保存为正文 TXT。已保存为摘要的记录可用「仅摘要补抓正文」重试。
 
 1.1.5 修复 ScienceDirect 已显示正文却保存为 `abstract_only`：该站部分正文段落使用 `div` 而不是 `<p>`。更新后在 `chrome://extensions` 重新加载扩展，再勾选「仅摘要补抓正文」重试。原摘要 TXT 会保留在 `abstracts` 子文件夹；新正文 TXT 保存在主文件夹。
 
