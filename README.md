@@ -37,6 +37,8 @@ Chrome 下载目录的 `DOIFulltextTXT` 文件夹中会出现：
 
 ## 适用范围
 
+1.1.8 扩展 ASM / PMC 上 `10.1128/genomea.*` 和 `10.1128/mra.*` 短篇报告识别。正文标题变化时，会回退到文章主体中的可见段落，并跳过摘要与参考文献。此前保存为仅摘要的记录可勾选「仅摘要补抓正文」重试。
+
 1.1.7 增加 PNAS 正文区域识别，适用于 DOI 前缀为 `10.1073/` 的文章。更新后在 `chrome://extensions` 重新加载扩展，并勾选「仅摘要补抓正文」重新处理此前只保存了摘要的 PNAS 文章。
 
 1.1.6 增加 ASM Journals 和 PMC 上的短篇 Genome Announcements 正文识别。带有「Genome Announcement」或「Announcement」标题的短篇正文可以保存为正文 TXT。已保存为摘要的记录可用「仅摘要补抓正文」重试。
