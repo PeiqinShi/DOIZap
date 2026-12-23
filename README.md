@@ -37,6 +37,8 @@ Chrome 下载目录的 `DOIFulltextTXT` 文件夹中会出现：
 
 ## 适用范围
 
+1.1.7 增加 PNAS 正文区域识别，适用于 DOI 前缀为 `10.1073/` 的文章。更新后在 `chrome://extensions` 重新加载扩展，并勾选「仅摘要补抓正文」重新处理此前只保存了摘要的 PNAS 文章。
+
 1.1.6 增加 ASM Journals 和 PMC 上的短篇 Genome Announcements 正文识别。带有「Genome Announcement」或「Announcement」标题的短篇正文可以保存为正文 TXT。已保存为摘要的记录可用「仅摘要补抓正文」重试。
 
 1.1.5 修复 ScienceDirect 已显示正文却保存为 `abstract_only`：该站部分正文段落使用 `div` 而不是 `<p>`。更新后在 `chrome://extensions` 重新加载扩展，再勾选「仅摘要补抓正文」重试。原摘要 TXT 会保留在 `abstracts` 子文件夹；新正文 TXT 保存在主文件夹。
