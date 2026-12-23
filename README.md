@@ -37,6 +37,8 @@ Chrome 下载目录的 `DOIFulltextTXT` 文件夹中会出现：
 
 ## 适用范围
 
+1.1.10 对 ASM 的 Genome Announcements 和 Microbiology Resource Announcements 短篇报告，先用 DOI 向 Europe PMC 查询开放获取记录，再尝试 Europe PMC 或 NCBI 的全文 XML。没有可用的 XML 时尝试出版社页面，识别独立正文区及其中的 `div[role="paragraph"]`。此前仅保存摘要的记录可勾选「仅摘要补抓正文」重试。
+
 1.1.9 支持提取 PNAS 正文区域中的 `div[role="paragraph"]`，并从独立的 Abstract 区块提取摘要。此前只保存了摘要的 PNAS 文章可勾选「仅摘要补抓正文」重试。
 
 1.1.8 扩展 ASM / PMC 上 `10.1128/genomea.*` 和 `10.1128/mra.*` 短篇报告识别。正文标题变化时，会回退到文章主体中的可见段落，并跳过摘要与参考文献。此前保存为仅摘要的记录可勾选「仅摘要补抓正文」重试。
